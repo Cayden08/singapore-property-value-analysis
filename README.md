@@ -3,7 +3,7 @@
 Helping middle-class family buyers find value-for-money residential properties in Singapore by weighing accessibility, location and budget across property types.
 
 ## Data
-5 datasets (points of interest, private property amenities, spatial metrics, sales transactions, subzones), merged into **517,591 transactions**.
+5 datasets (points of interest, private property amenities, spatial metrics, sales transactions, subzones), merged into **517,588 transactions**.
 
 ## Data cleaning (Python, pandas)
 - Removed null rows and an irrelevant "Other" category in points of interest; fixed inconsistent labels (e.g. "busstop" → "Bus Stop")
